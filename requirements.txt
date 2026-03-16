@@ -1,0 +1,2 @@
+yt-dlp
+# Nous ajouterons demucs et librosa lors des prochaines étapes
